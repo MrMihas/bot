@@ -1,7 +1,8 @@
 fastapi
 uvicorn
+python-dotenv
 pillow
 openpyxl
-python-dotenv
-google-generativeai
-python-multipart
+requests
+python-telegram-bot==20.3
+google-genai
