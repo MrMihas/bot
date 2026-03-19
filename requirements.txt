@@ -1,1 +1,7 @@
-
+fastapi
+uvicorn
+pillow
+openpyxl
+python-dotenv
+google-generativeai
+python-multipart
